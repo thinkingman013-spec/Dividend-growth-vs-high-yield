@@ -45,6 +45,8 @@ Run: `pip install -r requirements.txt && python3 pipeline.py`
 
 ## First results (2016-2025)
 
+![Cumulative dividend income](cumulative_income_chart.svg)
+
 - Consistent growers paid on average **$43.5** per $100 invested
   (median $42.2); median dividend growth x2.06, median 2025
   yield-on-cost about 6.0%.
